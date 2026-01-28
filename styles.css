@@ -1,0 +1,77 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "montserrat", sans-serif;
+    font-style: normal;
+    font-weight: 300;
+}
+
+header {
+    margin: 60px 0px 160px 80px;
+
+}
+
+#WeCare {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 60px;
+}
+
+#pet {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 30px;
+}
+
+section {
+    display: inline-block;
+}
+
+
+.img {
+  width: 30%;
+  height: 30%;
+  margin-left: 125px;
+  display: inline-block;
+
+}
+
+.buttons {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  cursor: pointer;
+
+}
+
+.text {
+    display: inline-block;
+    width: 535px;
+}
+
+#button {
+    cursor: pointer;
+    background-color: blueviolet;
+    border-radius: 10px;
+    font-size: 20px;
+    border: none;
+
+}
+
+#button2 {
+    border: none;
+    filter: drop-shadow(0px 4px 4px  );
+    border-radius: 20,5px;
+    background-color: chartreuse;
+    width: 239px;
+    height: 64px;
+    cursor: pointer;
+    font-size: 20px;
+    line-height: 34px;
+}
